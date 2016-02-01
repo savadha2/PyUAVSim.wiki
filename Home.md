@@ -20,7 +20,7 @@ How to use PyUAVSim for accomplishing each of the above is documented here along
 ### UAV Trim
 Trim refers to the UAV in equilibrium. Note that the states need not be zero. For example, the altitude which is a state need not be zero. It can be a constant.
 
-The fixedwing_uav_trim in apps can be used to trim your UAV. Note that you have to edit and supply the right configuration file that describes the airframe parameters. Here we use aerosonde.yaml which is inside th config file.
+The fixedwing_uav_trim in [apps](https://github.com/savadha2/PyUAVSim/tree/master/apps) can be used to trim your UAV. Note that you have to edit and supply the right configuration file that describes the airframe parameters. Here we use aerosonde.yaml which is inside the [configs](https://github.com/savadha2/PyUAVSim/tree/master/configs) folder.
 The script for trimming the UAV is below:
 
     from fixedwing_uav_trim import AppFixedWingUAVTrim
