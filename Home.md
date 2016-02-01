@@ -13,4 +13,21 @@ Objective of the simulator is to provide a light weight end-to-end simulator for
 
 How to use PyUAVSim for accomplishing each of the above is documented here along with some miscellaneous notes and observations
 
-== UAV Trim ==
+### UAV Trim
+Trim refers to the UAV in equilibrium. Note that the states need not be zero. For example, the altitude which is a state need not be zero but a constant.
+
+The fixedwing_uav_trim in apps can be used to trim your UAV. Note that you have to edit and supply the right configuration file that describes the airframe parameters. Here we use aerosonde.yaml which is inside th config file.
+The script for trimming the UAV is below:
+
+    from fixedwing_uav_trim import AppFixedWingUAVTrim
+    import numpy as np
+    import mpl_toolkits.mplot3d as a3
+    import pylab as pl
+
+    ax = a3.Axes3D(pl.figure(1))
+    ax.set_xlim3d(0, 200)
+    ax.set_ylim3d(-100, 100)
+    ax.set_zlim3d(0, 40)
+    initial_state = [0, 0, 0, 35.0, 0., 0.0, 0, 0, 0, 0, 0, 0]
+    uav = AppFixedWingUAVTrim(initial_state, 0, '../configs/aerosonde.yaml', ax)
+    uav.trim(35., 0.025, 100, 10000) #here is where we are trimming to Va = 25 m/s, gamma = 0.025 rad, R = 100 m
