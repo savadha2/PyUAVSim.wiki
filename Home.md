@@ -37,7 +37,7 @@ The script for trimming the UAV is below:
     uav = AppFixedWingUAVTrim(initial_state, 0, '../configs/aerosonde.yaml', ax)
     uav.trim(35., 0.025, 100, 10000) #here is where we are trimming to Va = 25 m/s, gamma = 0.025 rad, R = 100 m
 
-    #You can also animate this with the following script
+    #Animate this with the following script. Feel free to add plotting routines
     pl.show()
     for m in range(npoints):
         uav.update_state(dt = 1/200.)
