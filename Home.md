@@ -46,3 +46,5 @@ The script for trimming the UAV is below:
              pl.pause(.01)
 
 You can wath a video of the trim app in action [here](https://www.youtube.com/watch?v=o2eMB429d6w)
+
+The actual trim routine is implemented in [uav/dynamics](https://github.com/savadha2/PyUAVSim/blob/master/uav/dynamics.py) (line 370 onward). Yes the trim routine can be improved!
