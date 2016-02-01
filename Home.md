@@ -13,6 +13,10 @@ Objective of the simulator is to provide a light weight end-to-end simulator for
 
 How to use PyUAVSim for accomplishing each of the above is documented here along with some miscellaneous notes and observations
 
+
+***
+
+
 ### UAV Trim
 Trim refers to the UAV in equilibrium. Note that the states need not be zero. For example, the altitude which is a state need not be zero. It can be a constant.
 
@@ -41,4 +45,4 @@ The script for trimming the UAV is below:
              uav.update_view()
              pl.pause(.01)
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/o2eMB429d6w" frameborder="0" allowfullscreen></iframe>
+You can wath a video of the trim app in action [here](https://www.youtube.com/watch?v=o2eMB429d6w)
